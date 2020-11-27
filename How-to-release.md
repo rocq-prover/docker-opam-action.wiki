@@ -1,4 +1,4 @@
-As all other GitHub Actions, docker-coq-action follows some `Git flow` − with `master` as developing branch, and `v1` (resp. `v2`…) as release branch(es), assuming `v1` / `v1.x.y` follow semantic versioning.
+Like all other GitHub Actions, docker-coq-action follows some `Git flow` − with `master` as developing branch, and `v1` (resp. `v2`…) as release branch(es), assuming `v1` / `v1.x.y` follow semantic versioning.
 
 (As an aside, the `v1` git reference is implemented as a branch, rather than a "moving tag", to be closer to standard Git conventions.)
 
