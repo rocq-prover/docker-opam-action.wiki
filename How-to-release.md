@@ -26,7 +26,7 @@ As all other GitHub Actions, docker-coq-action follows some `Git flow` − with 
     git push
     ```
 
-* Make a GitHub release, following somewhat [this template](https://github.com/coq-community/docker-coq-action/releases/tag/v1.1.0):
+* Make a GitHub release, following somewhat [this template](https://github.com/coq-community/docker-coq-action/releases/tag/v1.2.0):
 
     `docker-coq-action v1.2.0`
     ```
