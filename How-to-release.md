@@ -28,12 +28,18 @@ As all other GitHub Actions, docker-coq-action follows some `Git flow` − with 
 
 * Make a GitHub release, following somewhat [this template](https://github.com/coq-community/docker-coq-action/releases/tag/v1.1.0):
 
-    `docker-coq-action v1.1.0`
+    `docker-coq-action v1.2.0`
     ```
-    New features:
-    * List installed packages before build (PR #24 by @liyishuai)
-    * Make `opam_file` optional (PR #27 by @erikmd)  
-      → if omitted, it defaults to `"."`, installing all `./*.opam` packages from this directory.
+    Bugfix:
+    * Prepend 'exec 2>&1' to custom_script to untangle output (PR #32 by @erikmd)
     
-    Details: https://github.com/coq-community/docker-coq-action/compare/v1.0.1...v1.1.0
+    Documentation:
+    * Add sudo-chown example & fail-fast remark (PR #30 by @erikmd)
+    
+    New Features:
+    * Add feature to export env variables (PR #31 by @erikmd)
+    * Split custom_script to enhance the customization experience (PR #33 by @erikmd)
+      → custom_script now interpolates `{{before_install}}, {{install}}, {{after_install}}, {{before_script}}, {{script}}, {{after_script}}, {{uninstall}}`
+    
+    **Changelog:** https://github.com/coq-community/docker-coq-action/compare/v1.1.0...v1.2.0 − **Refman:** [`v1.2.0`](https://github.com/coq-community/docker-coq-action/tree/v1.2.0#readme)
     ```
