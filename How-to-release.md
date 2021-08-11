@@ -11,13 +11,14 @@ Like all other GitHub Actions, docker-coq-action follows some `Git flow` − wit
     ```
     cd .../docker-coq-action
     git checkout master
-    git pull
+    git pull  # should be fast-forward
     
     git tag -n  # inspect the existing tags
     git tag -s v1.1.0 -m v1.1.0
     gitk
 
     git checkout v1
+    git pull  # should be fast-forward
     git merge v1.1.0  # should be fast-forward
     gitk
 
