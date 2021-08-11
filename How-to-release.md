@@ -19,7 +19,8 @@ Like all other GitHub Actions, docker-coq-action follows some `Git flow` − wit
 
     git checkout v1
     git pull  # should be fast-forward
-    git merge v1.1.0  # should be fast-forward
+    git merge master  # should be fast-forward
+    git diff v1.1.0..HEAD
     gitk
 
     git push origin v1.1.0
