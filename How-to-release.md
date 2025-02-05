@@ -45,3 +45,4 @@ Like all other GitHub Actions, docker-coq-action follows some `Git flow` − wit
     
     **Changelog:** https://github.com/coq-community/docker-coq-action/compare/v1.1.0...v1.2.0 − **Refman:** [`v1.2.0`](https://github.com/coq-community/docker-coq-action/tree/v1.2.0#readme)
     ```
+    after browsing https://github.com/coq-community/docker-coq-action/compare/v1.1.0...v1.2.0
