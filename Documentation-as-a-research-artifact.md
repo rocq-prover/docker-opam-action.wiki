@@ -1,0 +1,1 @@
+See [arXiv:2510.19089 \[cs.SE\]: "Docker-based CI/CD for Rocq/OCaml projects"](https://arxiv.org/abs/2510.19089).
